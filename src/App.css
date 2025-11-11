@@ -1,0 +1,94 @@
+/* src/App.css 하단에 추가 */
+
+.movie-list-container {
+  padding: 20px;
+}
+
+.movie-list-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+/* src/App.css에 다음 내용이 있는지 확인 */
+.main-header {
+  background-color: #1a1a1a; /* 어두운 배경색 */
+  color: white; 
+  display: flex; /* 💡 이게 핵심! 가로 정렬을 위한 설정 */
+  justify-content: space-between; 
+  align-items: center;
+  min-height: 60px; 
+  padding: 15px 20px;
+}
+
+.movie-list {
+  display: flex;
+  flex-wrap: wrap; /* 카드가 넘치면 다음 줄로 */
+  gap: 20px; /* 카드 사이 간격 */
+  justify-content: center; /* 가운데 정렬 */
+}
+
+.movie-card {
+  width: 250px; /* 카드 폭 */
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+  background-color: #fff;
+}
+
+.movie-card:hover {
+  transform: translateY(-5px); /* 호버 시 약간 위로 이동 효과 */
+}
+
+.movie-poster {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.movie-info {
+  padding: 15px;
+}
+
+.movie-title {
+  font-size: 1.1rem;
+  margin-top: 0;
+  margin-bottom: 10px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.movie-rating {
+  font-size: 0.9rem;
+  color: gold;
+  margin-bottom: 10px;
+}
+
+.movie-summary {
+  font-size: 0.8rem;
+  color: #666;
+  line-height: 1.4;
+  /* 요약 내용이 너무 길면 잘라줍니다 */
+  display: -webkit-box;
+  -webkit-line-clamp: 3; /* 3줄만 표시 */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.app-footer {
+  background-color: #333; /* 어두운 배경색 */
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 30px; /* 메인 콘텐츠와의 간격 */
+  width: 100%;
+}
+
+.app-footer p {
+  margin: 5px 0;
+  font-size: 0.9rem;
+}
